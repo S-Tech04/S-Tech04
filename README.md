@@ -43,8 +43,8 @@ If it runs in a browser, I can optimize it.
 ## 📊 Stats That Move
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=S-Tech04&show_icons=true&theme=radical&hide_border=true" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=S-Tech04&theme=radical&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=cwithsaif&show_icons=true&theme=radical&hide_border=true" height="180"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cwithsaif&theme=radical&hide_border=true" height="180"/>
 </p>
 
 ---
